@@ -7,33 +7,29 @@
   <img src="https://img.shields.io/badge/Academic-1º_DAW_STUCOM-10B981?style=for-the-badge" alt="STUCOM" />
 </p>
 
-> ⚠️ **Academic Context & Project Attribution Notice:**
-> The base web application (*DojoSearch - Martial Arts Event Discovery Platform*) was provided as an **evaluative QA and codebase debugging assignment** for the **1st year of Web Application Development (DAW)** at **STUCOM Pelai** (Barcelona) within module MP0487.
+> ⚠️ **Contexto Académico y Autoría:**
+> La aplicación web (*DojoSearch - Plataforma de Seminarios de Artes Marciales*) fue facilitada como **práctica de aseguramiento de calidad y depuración** para el 1º curso de **Desarrollo de Aplicaciones Web (DAW)** en **STUCOM Pelai** (Barcelona), módulo MP0487.
 > 
-> My contribution in this repository centered on **code inspection, debugging rendering inconsistencies, and resolving defect tickets through pull requests**.
+> Mi aportación se centró en la **auditoría de código, detección de fallos de renderizado dinámico y resolución de tickets mediante Pull Requests**.
 
 ---
 
-## 📌 Overview / Descripción General
+## Descripción del Proyecto
 
-### 🇬🇧 English
-This repository documents a software testing and debugging laboratory. The assignment involved auditing a martial arts seminar management platform to detect data inconsistency defects in dynamic views and patching the query mapping logic.
-
-### 🇪🇸 Español
 Práctica de depuración y aseguramiento de calidad de software orientada a la detección y resolución de inconsistencias de datos en vistas dinámicas para una plataforma de seminarios de artes marciales.
 
 ---
 
-## 🛠️ Resolved Issues & Pull Requests
+## Incidencias Resueltas y Pull Requests
 
 ### 🐛 Issue #1 / Pull Request #2:
-- **Title:** `ubicación field shows incorrect data in event details view`
-- **Defect Diagnosis:** The event details template was binding to an outdated location identifier key from the query result set, causing mismatched or empty venue information.
-- **Resolution:** Corrected SQL column aliasing and updated view property binding in `EventController.php` and the detail modal template.
-- **Validation:** Confirmed correct venue, address, and coordinates rendering for all seeded events.
+- **Título:** `ubicación field shows incorrect data in event details view`
+- **Diagnóstico del Fallo:** La plantilla de detalle del evento utilizaba un identificador de localización desfasado del resultado de la consulta SQL, mostrando información incorrecta o vacía.
+- **Resolución:** Se corrigió el alias de columna en SQL y se actualizó el enlace de propiedades en `EventController.php` y en la plantilla del modal de detalle.
+- **Validación:** Confirmada la correcta presentación de sede, dirección y coordenadas en todos los eventos registrados.
 
 ---
 
-## 📄 License
+## Licencia
 
-Distributed under the **MIT License**.
+Distribuido bajo la **Licencia MIT**.
