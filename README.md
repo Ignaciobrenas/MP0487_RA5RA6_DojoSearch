@@ -1,43 +1,39 @@
-﻿# ðŸ¥‹ DojoSearch Â· Martial Arts Event Discovery & Booking Platform
+# 🔍 DojoSearch · Codebase QA, Auditing & Bug-Fixing Assignment
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Role-QA_%26_Bug_Fixing-FF5722?style=for-the-badge" alt="QA Role" />
   <img src="https://img.shields.io/badge/PHP-8.x-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Data-XML_Seed-FF6600?style=for-the-badge" alt="XML" />
-  <img src="https://img.shields.io/badge/Academic-1Âº_DAW_STUCOM-10B981?style=for-the-badge" alt="STUCOM" />
+  <img src="https://img.shields.io/badge/Workflow-Pull_Requests-047857?style=for-the-badge&logo=github&logoColor=white" alt="PRs" />
+  <img src="https://img.shields.io/badge/Academic-1º_DAW_STUCOM-10B981?style=for-the-badge" alt="STUCOM" />
 </p>
 
-> ðŸŽ“ **Academic Project Notice:** Evaluative assignment for the **1st year of Web Application Development (DAW)** at **STUCOM Pelai** (Barcelona) within the Web Server Development module (MP0487 RA5 & RA6).
+> ⚠️ **Academic Context & Project Attribution Notice:**
+> The base web application (*DojoSearch - Martial Arts Event Discovery Platform*) was provided as an **evaluative QA and codebase debugging assignment** for the **1st year of Web Application Development (DAW)** at **STUCOM Pelai** (Barcelona) within module MP0487.
+> 
+> My contribution in this repository centered on **code inspection, debugging rendering inconsistencies, and resolving defect tickets through pull requests**.
 
 ---
 
-## ðŸ“Œ Overview / DescripciÃ³n General
+## 📌 Overview / Descripción General
 
-### ðŸ‡¬ðŸ‡§ English
-**DojoSearch** is a specialized web platform designed for martial arts academies, seminars, and tournament organizers. It allows practitioners to search for workshops, training camps, and competitions across different martial disciplines (Karate, Judo, BJJ, Muay Thai, Taekwondo) and reserve their spots.
+### 🇬🇧 English
+This repository documents a software testing and debugging laboratory. The assignment involved auditing a martial arts seminar management platform to detect data inconsistency defects in dynamic views and patching the query mapping logic.
 
-### ðŸ‡ªðŸ‡¸ EspaÃ±ol
-**DojoSearch** es una plataforma web especializada para academias de artes marciales, seminarios y torneos. Permite a practicantes y competidores buscar cursos formativos, concentraciones y campeonatos de diferentes disciplinas (Karate, Judo, BJJ, Muay Thai, Taekwondo) y reservar plazas.
-
----
-
-## âœ¨ Features
-
-- ðŸ¥‹ **Discipline Categorization:** Filter seminars and open mats by discipline and skill level.
-- ðŸ“ **Venue & Location Details:** Interactive details including dojo locations and schedules.
-- ðŸ‘¥ **User Profiles & Role Management:** Student registration and dojo master event administration.
-- ðŸ“¦ **XML Seed Support:** Import and export initial dojo catalogs via structured XML datasets (users.xml).
+### 🇪🇸 Español
+Práctica de depuración y aseguramiento de calidad de software orientada a la detección y resolución de inconsistencias de datos en vistas dinámicas para una plataforma de seminarios de artes marciales.
 
 ---
 
-## ðŸš€ How to Run
+## 🛠️ Resolved Issues & Pull Requests
 
-1. Import seed.sql into your local MySQL server.
-2. Configure database credentials in db_connection.php.
-3. Open http://localhost/DojoSearch-Platform in your web browser.
+### 🐛 Issue #1 / Pull Request #2:
+- **Title:** `ubicación field shows incorrect data in event details view`
+- **Defect Diagnosis:** The event details template was binding to an outdated location identifier key from the query result set, causing mismatched or empty venue information.
+- **Resolution:** Corrected SQL column aliasing and updated view property binding in `EventController.php` and the detail modal template.
+- **Validation:** Confirmed correct venue, address, and coordinates rendering for all seeded events.
 
 ---
 
-## ðŸ“„ License
+## 📄 License
 
 Distributed under the **MIT License**.
